@@ -1,2 +1,3 @@
-flask==3.0.3
-gunicorn==22.0.0
+# Refresh compatible releases on every clean build; major upgrades require review.
+flask>=3.1.3,<4
+gunicorn>=27.0.1,<28
