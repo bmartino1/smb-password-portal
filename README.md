@@ -329,3 +329,14 @@ curl http://127.0.0.1:8099/healthz
 This project is released under the [MIT License](LICENSE).
 
 The container includes Samba client utilities provided by the Samba project; those components remain subject to their respective upstream licenses.
+
+
+## Automated GHCR staging
+
+AMD64 builds run on main pushes, manual requests and the 28th of each month at 10:17 UTC. Python 3.12 maintenance releases and Debian Bookworm updates are refreshed at build time. Flask and Gunicorn remain explicitly pinned and Dependabot proposes reviewed updates. CI checks official Python lifecycle metadata and warns within one year of EOL. Isolated localhost WebUI checks use no Unraid mounts, host networking or real SMB credentials; no password changes are attempted. GHCR `latest` and `dev` are identical staging aliases. Docker Hub remains manually managed.
+
+```bash
+docker pull ghcr.io/bmartino1/smb-password-portal:latest
+```
+
+See [GHCR maintenance](docs/GHCR.md).
