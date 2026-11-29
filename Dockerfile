@@ -1,4 +1,4 @@
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 LABEL org.opencontainers.image.source="https://github.com/bmartino1/smb-password-portal"
 
 ENV PYTHONDONTWRITEBYTECODE=1
